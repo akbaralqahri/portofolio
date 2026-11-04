@@ -182,6 +182,7 @@
             'Data Scientist',
             'Data Engineer',
             'AI Engineer',
+            'Software Engineer',
             'BI Developer',
             'Machine Learning Engineer'
         ];
@@ -1346,25 +1347,28 @@
 
         'sub.projects': 'Proyek pilihan dari GitHub saya dan diberi label berdasarkan peran. Deployment publik dilengkapi live preview; karya internal privat memakai preview sintetis yang diberi label jelas.',
 
-        't.intel': 'Data Intelligence',
-        'sub.intel': 'Satu orang, tiga peran — siklus hidup data end-to-end dari pipeline, model, hingga keputusan. Klik salah satu peran untuk melihat proyeknya.',
+        't.intel': 'Data &amp; Sistem',
+        'sub.intel': 'Satu orang, empat peran — dari pipeline data dan model hingga aplikasi serta akses aman yang menjalankannya. Klik salah satu peran untuk melihat proyeknya.',
         'pl.da.h': 'Insight & Business Intelligence',
-        'pl.da.1': '<strong>8 dashboard strategis</strong> di Bank Indonesia — kepuasan stakeholder 85%, masukan langsung untuk keputusan level C.',
+        'pl.da.1': '<strong>8 dashboard strategis</strong> di Bank Indonesia — kepuasan stakeholder 85%, dipakai untuk pemantauan kinerja regional.',
         'pl.da.2': 'Waktu pelaporan terpangkas <strong>40%</strong> melalui otomasi Power BI di 5 kantor cabang regional.',
         'pl.ds.h': 'Machine Learning & Pemodelan',
-        'pl.ds.1': '<strong>Best Paper Award, ICoDSA 2025</strong> — klasifikasi saham XGBoost/SVM, publikasi terindeks Scopus.',
+        'pl.ds.1': '<strong>Best Paper Award, ICoDSA 2025</strong> — klasifikasi saham XGBoost/SVM, terbit di prosiding IEEE.',
         'pl.ds.2': 'Model peramalan ketahanan pangan dengan <strong>R² 85,1%</strong> menggunakan validasi silang time-series.',
         'pl.de.h': 'Pipeline & Otomasi',
         'pl.de.1': 'Manajemen data <strong>MySQL end-to-end</strong> di Cerebrum — ekstraksi, transformasi, dan integritas data.',
         'pl.de.2': 'Otomasi <strong>10K+ records</strong> dengan Gemini API untuk 200+ pengguna — waktu proses turun 75%.',
+        'pl.sn.h': 'Aplikasi &amp; Akses Aman',
+        'pl.sn.1': '<strong>ProductTrack v2</strong> — aplikasi internal yang dirilis lewat GitLab CI berbasis tag, gerbang tes, Docker, dan Cloud Run.',
+        'pl.sn.2': '<strong>Panel LAN</strong> — daftar subnet yang diizinkan, aturan firewall terbatas, login Argon2, penguncian, dan audit log.',
         'pl.link': 'lihat proyeknya →',
         'sub.dashboards': 'Jelajahi karya Power BI dan Looker Studio asli yang dikelompokkan berdasarkan platform dan proyek. Preview aplikasi internal tetap memakai data sintetis yang aman.',
 
         'hero.desc': 'Satu orang untuk seluruh siklus hidup data — membangun pipeline, memodelkan prediksi, dan menghadirkan dashboard tempat keputusan dibuat.',
 
         'about.lede': 'Saya mengubah <em>data mentah</em> menjadi keputusan — lewat analisis, model, dan dashboard yang benar-benar dipakai orang.',
-        'about.p1': 'Lulusan Data Science dari <strong>Telkom University</strong> dengan pengalaman akademik dan organisasi yang kuat, termasuk <strong>publikasi jurnal terindeks Scopus</strong>. Terampil dalam analisis data, visualisasi, pemodelan statistik, dan manajemen basis data.',
-        'about.p2': 'Kini menjadi <strong>Data &amp; AI Engineer di Cerebrum</strong> setelah memulai di sana sebagai Data Analyst — membangun layanan forecasting, otomasi QC, dan pipeline konten berbantuan LLM untuk platform persiapan ujian milik perusahaan. Sebelumnya menjadi Data Visualization Intern di <strong>Bank Indonesia</strong>.',
+        'about.p1': 'Lulusan Data Science dari <strong>Telkom University</strong> dengan pengalaman akademik dan organisasi yang kuat, termasuk <strong>paper konferensi terbitan IEEE</strong> yang meraih Best Paper di ICoDSA 2025. Terampil dalam analisis data, visualisasi, pemodelan statistik, dan manajemen basis data.',
+        'about.p2': 'Kini menjadi <strong>Data &amp; AI Engineer di Cerebrum</strong> setelah memulai di sana sebagai Data Analyst — membangun aplikasi internal, layanan forecasting, otomasi QC, dan pipeline konten berbantuan LLM untuk platform persiapan ujian milik perusahaan. Sebelumnya menjadi Data Analyst Intern di <strong>Bank Indonesia</strong>.',
 
         'stat.gpa': 'IPK',
         'stat.certs': 'Sertifikat',
@@ -1375,7 +1379,8 @@
         'xp.ceai.2': 'Membangun QC Agent, otomasi Playwright yang mengambil kunci jawaban dari sistem tryout internal lalu mengerjakan setiap tryout di aplikasi live dengan target skor sempurna — 33.500+ soal terverifikasi sebelum publish, menggantikan alur manual userscript dan CSV.',
         'xp.ceai.3': 'Merekayasa 8 generator soal berbasis seed (figural, jaring-jaring 3D, diagramatik, kosakata, kepribadian, tes hitung cepat, dan ketelitian, serta PCPM Bank Indonesia), masing-masing dengan validasi bawaan dan ekspor Word/PDF/Excel.',
         'xp.ceai.4': 'Merilis pipeline LLM (Claude API + rule engine) yang menyusun kunci dan pembahasan untuk tryout TKA 300 soal serta membuat paket setara — 2.422/2.422 kunci hitungan terverifikasi ulang secara independen, dengan UI blind review untuk membandingkan pembahasan AI dengan tim akademik.',
-        'xp.ceai.5': 'Memindahkan task tracker tim produk dari Apps Script ke Vercel lalu ke GCP Cloud Run lewat GitLab CI, memigrasikan 18 tab Google Sheets ke MySQL, dan menambahkan server MCP agar manajer bisa menanyakan task dan OKR lewat Claude.',
+        'xp.ceai.5': 'Memindahkan task tracker tim produk dari Apps Script ke Vercel lalu ke GCP Cloud Run lewat GitLab CI dengan gerbang tes, mengimpor dan memverifikasi snapshot data Sheets di MySQL menjelang pengalihan produksi, dan menambahkan server MCP agar manajer bisa menanyakan task dan OKR lewat Claude.',
+        'xp.ceai.7': 'Membangun panel LAN kantor dengan FastAPI: daftar subnet yang diizinkan, aturan firewall per port dan subnet, login Argon2, penguncian, dua peran, dan audit log, tanpa endpoint shell dan tanpa port forwarding.',
         'xp.ceai.6': 'Mengklasifikasikan 3.375 tiket Report Center (Apr–Jul 2026) dan mengotomasi dashboard helpdesk bulanan — 81% ternyata kasus edukasi pengguna dan hanya 5% perbaikan konten sungguhan.',
         'xp.ceda.1': 'Membangun sistem forecasting Cerebrum versi pertama (Streamlit + Prophet dengan tuning grid search) untuk memprediksi puncak pengguna, aktivitas, dan transaksi per platform serta merencanakan pekerjaan pra-event, peak, dan pasca-event.',
         'xp.ceda.2': 'Mencatat 219 event kalender seleksi (registrasi, ujian, pengumuman) dari 9 database platform agar forecast selaras dengan siklus ujian yang sebenarnya.',
@@ -1384,7 +1389,7 @@
         'xp.garda.1': 'Mengembangkan solusi berbasis AI menggunakan Google Gemini API dengan akurasi 92% dalam pemrosesan teks.',
         'xp.garda.2': 'Mengotomasi konversi 10K+ soal ujian untuk 200+ pengguna, memangkas waktu proses hingga 75%.',
         'xp.ta.1': 'Meningkatkan performa mahasiswa 30% melalui workshop Python dan SQL; mengevaluasi 500+ tugas.',
-        'xp.bi.1': 'Menghasilkan 8 dashboard strategis dengan kepuasan stakeholder 85%, memengaruhi keputusan level C secara langsung.',
+        'xp.bi.1': 'Menghasilkan 8 dashboard strategis untuk pemantauan kinerja regional dengan kepuasan stakeholder 85%.',
         'xp.bi.2': 'Memangkas waktu pelaporan 40% melalui otomasi Power BI di 5 kantor cabang regional.',
 
         'proj.1': 'Bot keuangan pribadi yang mencatat transaksi ke Google Sheets dengan analitik AI: input bahasa natural, kategorisasi otomatis, pelacakan saldo real-time, dan laporan berkala dengan rekomendasi anggaran.',
@@ -1405,21 +1410,35 @@
         'proj.snpmb-analyst': 'Dashboard interaktif SNBT dan SNBP dengan data daya tampung serta peminat 2021–2026, eksplorasi PTN dan program studi, simulasi peluang, rekomendasi, dan wishlist pribadi.',
         'proj.ypc-emas': 'Workspace analisis teknikal untuk instrumen emas dan perak dengan sinyal multi-strategi, RSI, MACD, Bollinger Bands, moving average, analisis performa, dan modul belajar.',
         'proj.ypc-saham': 'Aplikasi analisis saham Indonesia dengan pencarian emiten, indikator teknikal, strategi trading yang dapat diatur, ringkasan sinyal dan return, grafik interaktif, rekomendasi, serta modul belajar investor.',
-        'proj.food-security': 'Dashboard berbasis ML untuk analisis ketahanan pangan Indonesia (R² 85,1%) dengan validasi silang time-series, validasi data otomatis, peramalan, feature importance, dan penilaian risiko provinsi.',
+        'proj.food-security': 'Dashboard pendukung keputusan berbasis ML untuk ketahanan pangan di 9 provinsi Indonesia Timur dan 127 kabupaten/kota (R² 85,1%), dengan validasi silang time-series, validasi data otomatis, peramalan skenario, feature importance, dan peta risiko geografis. Paper finalis 10 besar AKSINOMI SULAMPUA 2025.',
         'proj.cerebrum-forecasting': 'Platform forecasting multivariat berorientasi produksi yang memadukan Prophet, rolling-origin cross-validation, deteksi fase event, simulasi what-if, dan agregasi harian SQL dari data warehouse MySQL melalui FastAPI.',
+        'proj.lan-panel': 'Panel multi-pengguna agar tim dapat menyalakan, menghentikan, dan membuka aplikasi internal terdaftar lewat LAN kantor, tanpa endpoint shell dan tanpa akses ke PC host.',
+        'cs.lan.1': '<strong>Masalah.</strong> Aplikasi internal bersama berjalan di satu PC kantor, dan anggota tim perlu mengoperasikannya tanpa akses jarak jauh ke PC itu.',
+        'cs.lan.2': '<strong>Pendekatan.</strong> Menyusun akses berlapis: skrip firewall yang hanya membuka satu port untuk satu subnet pada profil Private; middleware yang memeriksa alamat koneksi dan header Host serta mengabaikan X-Forwarded-For; login Argon2 dengan pemeriksaan CSRF dan Origin; serta dua peran dengan audit log. Akses jarak jauh ke dashboard utama memakai Tailscale dengan pemeriksaan identitas.',
+        'cs.lan.3': '<strong>Dampak.</strong> Lima kali gagal login mengunci username dan IP selama sepuluh menit, hanya aplikasi terdaftar yang bisa dikendalikan, port forwarding tidak diperlukan, dan tes otomatis mencakup aturan jaringan, sesi, serta penghentian proses normal dan paksa.',
+        'proj.producttrack': 'Pelacak proyek dan task internal untuk tim produk, dibangun ulang dari Apps Script menjadi aplikasi web berversi dengan izin per peran, jurnal aktivitas, dan rilis berbasis tag.',
+        'cs.pt.1': '<strong>Masalah.</strong> Tracker tim produk bermula dari aplikasi Apps Script di Google Sheets dan membutuhkan rilis terkendali, izin yang lebih jelas, serta jalur menuju basis data sungguhan.',
+        'cs.pt.2': '<strong>Pendekatan.</strong> Mengadaptasi pipeline tim IT sehingga setiap tag vX.Y.Z harus cocok dengan versi aplikasi dan lulus tes sebelum image Docker dibangun dan dirilis ke Cloud Run. Menambahkan izin per peran, request ID pada log, dan koneksi MySQL yang tidak pernah turun dari TLS.',
+        'cs.pt.3': '<strong>Dampak.</strong> 49 berkas tes menjaga setiap rilis. Snapshot 653 task dan 4.278 peristiwa jurnal sudah diimpor dan diverifikasi di MySQL; produksi tetap memakai Sheets sampai pengalihan akhir.',
+        'proj.guru': 'Papan proyek publik dan dashboard internal untuk mengelola guru freelance: proyek terbuka, kuota, pengambilan, rekap fee, dan notifikasi dalam aplikasi, di atas Google Sheets.',
+        'cs.guru.1': '<strong>Masalah.</strong> Dashboard bergantung pada Google Sheets, sehingga kegagalan refresh tidak boleh terlihat seperti tabel kosong.',
+        'cs.guru.2': '<strong>Pendekatan.</strong> Mempertahankan data terakhir dengan banner sinkronisasi tertunda, polling sekitar 60 detik yang melambat hingga 180 detik saat gagal dan berhenti saat tab tersembunyi atau offline, serta cache per jenis data.',
+        'cs.guru.3': '<strong>Dampak.</strong> Tim tetap bisa bekerja saat sumber data terganggu dan dapat melihat bagian yang gagal serta waktu sinkronisasi terakhir.',
         'action.live': 'Lihat demo <span aria-hidden="true">↗</span>',
         'note.cold': '≈30 dtk cold start (hosting gratis)',
         'preview.synthetic': 'PRIVAT · PREVIEW AMAN',
         'repo.private': 'Repository privat',
+        'repo.internal': 'Aplikasi internal',
+        'preview.internal': 'INTERNAL · PREVIEW AMAN',
         'note.synthetic': 'Data sintetis · tanpa data perusahaan',
 
         'cs.toggle': 'Studi kasus — masalah → pendekatan → dampak',
         'cs.poverty.1': '<strong>Masalah.</strong> Data kemiskinan provinsi melewati perubahan cakupan administrasi dan jendela pengukuran, sehingga peringkat langsung dapat menyamarkan perbedaan semesta data serta pengelompokan geografis.',
         'cs.poverty.2': '<strong>Pendekatan.</strong> Mengharmonisasi data BPS menjadi semesta analisis 38/34/32 provinsi, memvalidasi ensemble 50% naive lag-1 dan 50% Ridge melalui walk-forward testing, mengukur autokorelasi spasial, lalu mengemas hasilnya dalam portal Next.js/Vinext.',
         'cs.poverty.3': '<strong>Dampak.</strong> Tren nasional, profil provinsi, empat mode spasial, diagnostik model, dan forecast eksperimental 2026 kini dapat diperiksa dalam satu antarmuka tanpa menampilkan proyeksi sebagai angka resmi BPS.',
-        'cs.pddikti.1': '<strong>Masalah.</strong> Data pendidikan tinggi Indonesia tersebar dan penamaan wilayahnya tidak konsisten, sehingga perguruan tinggi sulit dibandingkan antar provinsi dan kota.',
+        'cs.pddikti.1': '<strong>Masalah.</strong> Membandingkan perguruan tinggi antar provinsi dan kota menuntut setiap data terpetakan konsisten ke batas wilayah resmi.',
         'cs.pddikti.2': '<strong>Pendekatan.</strong> Membangun pipeline Node.js yang memetakan 5.433 perguruan tinggi ke batas wilayah resmi Kemendagri, dijaga 34 pemeriksaan kualitas data independen, dirilis sebagai dashboard Leaflet siap offline.',
-        'cs.pddikti.3': '<strong>Dampak.</strong> Akreditasi, median biaya, dan cakupan 38 provinsi serta 514 kabupaten/kota kini bisa dijelajahi dalam satu peta — setiap angka dapat ditelusuri ke pipeline yang tervalidasi.',
+        'cs.pddikti.3': '<strong>Dampak.</strong> Akreditasi, median biaya, dan cakupan 38 provinsi serta 514 kabupaten/kota kini bisa dijelajahi dalam satu peta.',
         'cs.sppg.1': '<strong>Masalah.</strong> Data SPPG nasional sulit dibandingkan ketika cakupan geografis, kualitas alamat, dan presisi lokasi berbeda-beda antarwilayah.',
         'cs.sppg.2': '<strong>Pendekatan.</strong> Membangun portal Leaflet responsif dengan marker cluster, filter yang dapat dibagikan, skor kesiapan data, perbandingan provinsi, metode demand gap, serta lapisan admin Supabase opsional yang dilindungi RLS dan audit log.',
         'cs.sppg.3': '<strong>Dampak.</strong> Persebaran, konsentrasi cakupan, masalah data, dan konteks operasional dapat diperiksa dalam satu antarmuka publik dengan fallback snapshot statis untuk akses yang andal.',
@@ -1429,12 +1448,12 @@
         'cs.qgen.1': '<strong>Masalah.</strong> Menulis paket latihan baru secara manual untuk banyak format ujian lambat, butir berulang mudah lolos, dan setiap kunci yang diketik tangan berpeluang membawa kesalahan ke peserta.',
         'cs.qgen.2': '<strong>Pendekatan.</strong> Membangun generator deterministik — seed yang sama menghasilkan paket yang sama — dengan validator yang menghitung ulang kunci alih-alih memercayai generator, menambahkan pemeriksaan anti-duplikat terhadap bank referensi, serta memakai Claude API dan rule engine untuk menyusun pembahasan TKA di balik UI blind review.',
         'cs.qgen.3': '<strong>Dampak.</strong> Tervalidasi dalam skala besar: 4.500 butir tes ketelitian di 50 paket tanpa satu pun pengulangan, 3.000 soal diagramatik tanpa gambar berulang, dan 2.422/2.422 kunci TKA terverifikasi ulang secara independen.',
-        'cs.maganghub.1': '<strong>Masalah.</strong> Pelaporan kinerja regional disusun manual dari banyak sistem sumber — lambat, tidak konsisten, dan sulit diaudit.',
-        'cs.maganghub.2': '<strong>Pendekatan.</strong> Merancang ETL multi-database ke data warehouse berskema star dan membangun ulang pelaporan menjadi empat dashboard Power BI produksi, terdokumentasi dalam 120 tugas magang.',
-        'cs.maganghub.3': '<strong>Dampak.</strong> Waktu pelaporan turun sekitar 40% di lima kantor cabang, dan delapan dashboard strategis mencapai kepuasan stakeholder 85% dengan masukan langsung ke keputusan level C.',
-        'cs.food.1': '<strong>Masalah.</strong> Perencanaan ketahanan pangan provinsi butuh sinyal risiko ke depan, tetapi indikator dasarnya bising, tidak lengkap, dan jarang tervalidasi.',
-        'cs.food.2': '<strong>Pendekatan.</strong> Melatih peramal Random Forest dengan validasi silang time-series dan validasi data otomatis, lalu menyajikan peramalan, feature importance, dan skor risiko provinsi di Streamlit.',
-        'cs.food.3': '<strong>Dampak.</strong> Mencapai R² 85,1% di 34 provinsi — perencana mendapat pandangan dini yang bisa diperiksa, bukan spreadsheet statis.',
+        'cs.maganghub.1': '<strong>Masalah.</strong> Data pelaporan Cerebrum tersebar di banyak database platform tanpa satu sumber kebenaran.',
+        'cs.maganghub.2': '<strong>Pendekatan.</strong> Membangun ETL multi-database ke satu star schema MySQL, menghubungkan Power BI secara langsung, dan merilis empat dashboard produksi selama program Magang Hub di Cerebrum.',
+        'cs.maganghub.3': '<strong>Dampak.</strong> 120 tugas magang selesai untuk 7 divisi selama 5 bulan aktif, dengan 72 deliverable tertaut di task tracker.',
+        'cs.food.1': '<strong>Masalah.</strong> Risiko ketahanan pangan di Indonesia Timur dipengaruhi sinyal ekonomi, kesehatan, pendidikan, dan demografi yang berubah dari waktu ke waktu, sehingga model yang berguna harus menjaga urutan waktu dan menunjukkan ketidakpastian.',
+        'cs.food.2': '<strong>Pendekatan.</strong> Melatih Random Forest dengan validasi silang time-series pada 889 baris kabupaten-tahun (2018–2024), menambahkan pemeriksaan skema dan rentang otomatis, ketidakpastian bootstrap, serta skenario optimistis, dasar, dan pesimistis di Streamlit.',
+        'cs.food.3': '<strong>Dampak.</strong> Mencapai R² 85,1% dengan peta risiko provinsi dan kabupaten dalam satu dashboard, dan menjadi paper SIPEKAN, finalis 10 besar AKSINOMI SULAMPUA 2025.',
 
         'cert.verify': 'Verifikasi kredensial <svg width="11" height="11" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M7 17 17 7"/><path d="M7 7h10v10"/></svg>',
         'cert.1': 'Analitik data, Python, SQL, visualisasi data, analisis data statistik.',
@@ -1442,14 +1461,24 @@
         'cert.3': 'Data wrangling, exploratory data analysis, dan pemrograman Python dalam konteks data science.',
         'cert.4': 'Looker Studio untuk visualisasi data dan pelaporan business intelligence.',
         'cert.5': 'Analisis data deret waktu menggunakan Python dan teknik peramalan statistik.',
+        'cert.bnsp': 'Sertifikasi kompetensi nasional yang mencakup delapan unit: kebutuhan pengelolaan data, perencanaan integrasi, pengumpulan, penelaahan, validasi, penentuan objek data, pembersihan, dan business intelligence. Berlaku hingga Agustus 2029.',
         'cert.6': 'Administrasi sistem, dasar jaringan, dan layanan infrastruktur TI.',
 
         'awd.1.link': 'Terbit di IEEE Xplore — DOI <svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M7 17 17 7"/><path d="M7 7h10v10"/></svg>',
         'awd.1.1': 'Diberikan untuk paper "Classification of Stocks with Potential to Reach Minimum Price Levels on the Indonesian Stock Exchange using SVM and XGBoost".',
         'awd.1.2': 'Berkolaborasi dengan pembimbing akademik Bapak Deni Saepudin dari Telkom University.',
         'awd.1.3': 'Menyoroti pemodelan prediktif dalam klasifikasi saham untuk edukasi dan riset.',
-        'awd.2.1': 'Salah satu dari 3 tim proyek akhir terbaik di antara peserta Batch 22.',
+        'awd.2.1': 'Meraih Best Final Project pada Batch 22 bootcamp.',
         'awd.2.2': 'Program intensif 2 minggu mencakup SQL, Python, statistik, dan visualisasi data.',
+        'awd.3.h': 'Finalis 10 Besar — Kategori Umum',
+        'awd.3.e': 'Call for Paper 3rd AKSINOMI SULAMPUA 2025 — Perwakilan Bank Indonesia Provinsi Sulawesi Selatan',
+        'awd.3.0': 'Paper: "SIPEKAN: Sistem Prediksi Ketahanan Pangan berbasis Machine Learning sebagai Supporting Model Perumusan Kebijakan".',
+        'awd.3.link': 'Kode sumber di GitHub <svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M7 17 17 7"/><path d="M7 7h10v10"/></svg>',
+        'awd.3.1': 'Tema: "Unlocking New Sources of Growth in Eastern Indonesia".',
+        'awd.3.2': 'Sertifikat Nomor 27/1609/Mks/Srt/B.',
+        'pat.h': 'Hak Cipta Tercatat — Aplikasi Suit Gunting Batu Kertas',
+        'pat.e': 'Program Komputer, Direktorat Jenderal Kekayaan Intelektual — Nomor Pencatatan 000639441',
+        'pat.0': 'Salah satu dari enam pencipta; pemegang hak ciptanya adalah Universitas Telkom.',
         'pat.1': 'Aplikasi command-line Python yang menyimulasikan Suit Gunting-Batu-Kertas dengan backend yang dapat dikonfigurasi sehingga admin dapat mengatur probabilitas menang pengguna.',
         'pat.2': 'Alat edukasi yang menunjukkan bagaimana sistem judi online dapat dimanipulasi, meningkatkan kesadaran pelajar muda.',
         'org.1': '<strong>Chairman of BPM HimaDS</strong> (Feb 2024 — Mar 2025): pemimpin utama Badan Perwakilan Mahasiswa, mengarahkan strategi dan mengawasi seluruh program kerja himpunan.',
@@ -1465,7 +1494,8 @@
 
         'cat.da': '— insight & BI',
         'cat.ds': '— ML & pemodelan',
-        'cat.de': '— pipeline & otomasi'
+        'cat.de': '— pipeline & otomasi',
+        'cat.sn': '— aplikasi & akses aman'
     };
 
     var currentLang = 'en';
@@ -1527,7 +1557,7 @@
         var btns = document.querySelectorAll('.pf-btn');
         if (!rows.length || !btns.length) return;
 
-        var counts = { all: rows.length, da: 0, ds: 0, de: 0 };
+        var counts = { all: rows.length, da: 0, ds: 0, de: 0, sn: 0 };
         rows.forEach(function (r) {
             (r.getAttribute('data-roles') || '').split(/\s+/).forEach(function (k) {
                 if (counts[k] !== undefined) counts[k]++;

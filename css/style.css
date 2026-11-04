@@ -268,7 +268,7 @@ section .container { padding-top: clamp(90px, 12vh, 150px); padding-bottom: 10px
 .mq-sep { color: var(--accent); margin: 0 26px; font-size: 0.9em; }
 
 /* ---------- DATA INTELLIGENCE PILLARS ---------- */
-.pillar-grid { display: grid; grid-template-columns: repeat(3, 1fr); gap: 20px; }
+.pillar-grid { display: grid; grid-template-columns: repeat(2, 1fr); gap: 20px; }
 .pillar-card {
     --role-accent: var(--accent);
     position: relative;
@@ -281,6 +281,7 @@ section .container { padding-top: clamp(90px, 12vh, 150px); padding-bottom: 10px
 }
 .pillar-card:nth-child(2) { --role-accent: var(--accent-2); }
 .pillar-card:nth-child(3) { --role-accent: var(--accent-3, var(--accent-2)); }
+.pillar-card:nth-child(4) { --role-accent: var(--accent); }
 .pillar-card:hover { background: var(--card-hover); border-color: var(--border-strong); border-top-color: var(--role-accent); transform: translateY(-5px); }
 .pillar-tag {
     font-family: 'Fira Code', monospace; font-size: 0.7rem; font-weight: 600;

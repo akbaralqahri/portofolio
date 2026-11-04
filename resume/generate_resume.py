@@ -266,7 +266,7 @@ def build_story():
         Paragraph(
             "Data &amp; AI Engineer with hands-on experience across data analytics, "
             "data science, and data engineering. Builds MySQL-to-Power BI reporting pipelines, "
-            "production forecasting systems, browser-automation QC, and LLM-assisted content pipelines. "
+            "production forecasting systems, internal applications released to Cloud Run, browser-automation QC, and LLM-assisted content pipelines. "
             "Delivered 8 strategic dashboards, reduced reporting time by 40%, and automated "
             "10K+ records for 200+ users while maintaining data quality, model validation, and "
             "stakeholder-ready communication.",
@@ -290,7 +290,8 @@ def build_story():
                 "Rebuilt forecasting as a FastAPI + Prophet service on the MySQL <b>_AllinMain</b> warehouse: SQL-side aggregation (about <b>3 rows per day</b> instead of millions) and a composite index cut queries from tens of seconds to milliseconds across <b>16 platforms</b>.",
                 "Built QC Agent (Playwright, SQLite, Telegram) that pulls answer keys from the internal tryout system and sits each tryout expecting a perfect score; <b>33,500+ questions</b> verified before publish.",
                 "Engineered <b>8 seed-based question generators</b> with built-in validation, and an LLM pipeline (Claude API + rule engine) for a 300-item TKA tryout with <b>2,422/2,422</b> computed keys re-verified.",
-                "Moved the product task tracker from Apps Script to Vercel and GCP Cloud Run via GitLab CI, migrated <b>18 Sheets tabs</b> to MySQL, and added an MCP server for querying tasks and OKRs through Claude.",
+                "Moved the product task tracker from Apps Script to Vercel and GCP Cloud Run via GitLab CI with test gates, imported and verified a MySQL snapshot ahead of the production switch, and added an MCP server for querying tasks and OKRs through Claude.",
+                "Built an office-LAN control panel with FastAPI: subnet allow-list, firewall rules scoped by port and subnet, Argon2 login, lockouts, roles, and audit logs, with no shell endpoint or port forwarding.",
                 "Classified <b>3,375 Report Center tickets</b> and automated the monthly helpdesk dashboard: 81% user education, 5% genuine content fixes.",
             ],
         ),
@@ -351,8 +352,32 @@ def build_story():
             "<b>Applications, AI &amp; Automation:</b> FastAPI, Next.js, Streamlit, Playwright, Claude API, Gemini API, MCP, REST APIs, Plotly",
             compact_style,
         ),
+        Paragraph(
+            "<b>Infrastructure &amp; Network:</b> Docker, GitLab CI, GCP Cloud Run, TLS, subnet allow-lists, Windows Firewall, Tailscale, Cloudflare Tunnel",
+            compact_style,
+        ),
         PageBreak(),
         section("Projects"),
+        project(
+            "Agent Office LAN Panel",
+            "Software / Network",
+            "2026",
+            "FastAPI, SQLite, Argon2, Windows Firewall, Tailscale",
+            [
+                "Built a multi-user panel to run registered internal applications over the office LAN, with no shell endpoint and no port forwarding.",
+                "Layered access through scoped firewall rules, subnet and Host checks, Argon2 login, CSRF and Origin checks, lockouts, roles, and audit logs.",
+            ],
+        ),
+        project(
+            "ProductTrack v2",
+            "Software / Data Engineer",
+            "2026",
+            "Node.js, Docker, GitLab CI, Cloud Run, MySQL",
+            [
+                "Rebuilt the product team's tracker into a versioned web application with per-role permissions and an activity journal.",
+                "Adapted a tag-based release pipeline with a version check, <b>49 test files</b>, Docker build, and Cloud Run deployment.",
+            ],
+        ),
         project(
             "Cerebrum Multivariate Forecasting",
             "Data Scientist / Data Engineer",
@@ -384,13 +409,13 @@ def build_story():
             ],
         ),
         project(
-            "Food Security Forecasting Dashboard",
+            "SIPEKAN - Food Security Forecasting",
             "Data Scientist",
             "2025",
             "Random Forest, Time Series, Streamlit, Plotly",
             [
-                "Achieved <b>R2 = 0.851</b> for food security forecasting across 34 Indonesian provinces.",
-                "Applied time-series cross-validation, automated validation, feature importance, and provincial risk assessment.",
+                "Achieved <b>R2 = 0.851</b> for food security forecasting across <b>9 provinces and 127 districts/cities</b> (889 district-year rows, 2018-2024).",
+                "Applied time-series cross-validation, automated validation, feature importance, scenarios, and geographic risk views.",
             ],
         ),
         project(
@@ -423,25 +448,18 @@ def build_story():
                 "Integrated valuation, capital-needs analysis, ARA scenarios, listing calendars, and investor scorecards.",
             ],
         ),
-        project(
-            "Financial Planner Dashboard",
-            "Data Analyst",
-            "2026",
-            "Python, Streamlit, Scenario Planning",
-            [
-                "Created a personal-finance command center with an instant financial-health score.",
-                "Combined budgeting, emergency-fund planning, debt payoff, financial goals, and FIRE simulation.",
-            ],
-        ),
         section("Achievements & Leadership"),
         bullet(
             '<b>Best Paper Award, ICoDSA 2025</b> - Published in IEEE proceedings; '
             '<link href="https://doi.org/10.1109/ICoDSA67155.2025.11157479" color="#111111"><u>DOI: 10.1109/ICoDSA67155.2025.11157479</u></link>.'
         ),
-        bullet("<b>Top 3 Final Project</b> - MySkill Data Analysis Bootcamp, 2025."),
-        bullet("<b>Patent Holder</b> - Educational Software, Patent No. 000639441."),
+        bullet("<b>Best Final Project</b> - MySkill Data Analysis Bootcamp, Batch 22, 2025."),
+        bullet("<b>Top 10 Finalist, General Category</b> - Call for Paper 3rd AKSINOMI SULAMPUA, Bank Indonesia South Sulawesi, 2025; paper: SIPEKAN."),
+        bullet("<b>Registered Copyright (Co-creator)</b> - Aplikasi Suit Gunting Batu Kertas, computer program, Recording No. 000639441; held by Telkom University."),
         bullet("<b>Chairman</b> - Data Science Student Representative Board."),
         section("Certifications"),
+        bullet("<b>BNSP Certified Data Analyst (Analis Data)</b> - LSP BPVP Pangkep, No. 2120.J62.0.2.1958.00163.2.2312, valid until August 2029."),
+        bullet("System Administration and IT Infrastructure Services - Google (Coursera), 2022."),
         bullet("Data Analysis Fullstack Bootcamp - MySkill, 2025."),
         bullet("Data Science Fundamental - MySkill, 2025."),
         bullet("Time Series Analysis - MySkill, 2025."),
