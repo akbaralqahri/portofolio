@@ -1,39 +1,44 @@
-<div align="center">
-
-<!-- ══════════════ PIXEL QUEST — MUHAMMAD ALI AKBAR AL-QAHRI ══════════════
-     Seluruh visual di README ini adalah SVG pixel-art yang digenerate custom.
-     Banner otomatis berganti siang/malam mengikuti tema GitHub (UPG-08). -->
-
+<a href="https://akbaralqahri.github.io/portofolio/">
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="asset/readme/banner-night.svg">
-  <img src="asset/readme/banner-day.svg" width="100%" alt="PLAYER 1: MUHAMMAD ALI AKBAR AL-QAHRI — DATA INTELLIGENCE QUEST">
+  <source media="(prefers-color-scheme: dark)" srcset="asset/readme/banner-malam.webp">
+  <img src="asset/readme/banner-senja.webp" width="100%" alt="The portfolio's landscape: a mountain valley at sunset, or under an aurora in dark mode, with the name Muhammad Ali Akbar Al-Qahri above it.">
 </picture>
+</a>
 
-<img src="asset/readme/hud.svg" width="100%" alt="HUD — HP penuh · koin ×10K records · XP LV.25 · WORLD 1-1">
+# Portfolio
 
-<img src="asset/readme/avatar-plate.svg" width="100%" alt="Avatar pixel Muhammad Ali Akbar Al-Qahri — CLASS: DATA INTELLIGENCE · LV.25 · GUILD: PT CEREBRUM · BANDUNG">
+The source of **[akbaralqahri.github.io/portofolio](https://akbaralqahri.github.io/portofolio/)**, my portfolio as a Data & AI Engineer.
 
-<img src="asset/readme/dialog.svg" width="100%" alt="AKBAR: Every module must lead to a clearer decision.">
+The whole page is one evening. It opens at golden hour, the sun sets as you scroll, and it ends at night under an aurora.
 
-<img src="asset/readme/worldmap.svg" width="100%" alt="World map — level 1-1 Food Security, 1-2 Campus Map 5433, 1-3 IPO Terminal, 2-1 Stock Oracle, menuju Portfolio Castle">
+- **Drawn in code.** The sky, mountains, and foreground are three live canvases, not image files.
+- **Lights you can open.** Every light in the valley stands for a project, dashboard, certificate, or award.
+- **Play the evening.** A 15-second time-lapse from golden hour to night, with optional generated sound.
+- **No build step.** Plain HTML, CSS, and JavaScript, served by GitHub Pages.
 
-▶&nbsp; [**1-1 FOOD SECURITY**](https://github.com/akbaralqahri/food_security_forecasting) · [**1-2 CAMPUS MAP**](https://github.com/akbaralqahri/PerguruanTinggiIndonesia) · [**1-3 IPO TERMINAL**](https://github.com/akbaralqahri/SahamIPO) · [**2-1 STOCK ORACLE**](https://github.com/akbaralqahri/Stocks_Classification) · [**🏰 PORTFOLIO CASTLE**](https://akbaralqahri.github.io/portofolio/)
+## Run it locally
 
-<img src="asset/readme/stats.svg" width="100%" alt="Character stats — Python LV.9, SQL/MySQL LV.8, Power BI LV.9, ML/sklearn LV.7, FastAPI/GCP LV.7">
+```bash
+git clone https://github.com/akbaralqahri/portofolio.git
+cd portofolio
+python -m http.server 8000
+```
 
-<img src="asset/readme/inventory.svg" width="100%" alt="Inventory — Python Potion, SQL Sword, Power BI Shield, sklearn Tome, FastAPI Gem, Git Key">
+Then open http://localhost:8000.
 
-<img src="asset/readme/boss.svg" width="100%" alt="Boss battle dimenangkan — RAW DATA tersisa 6% HP. Hasil: 8 dashboards, reporting +40%, 10K+ records, Best Paper ICoDSA 2025">
+## Where things are
 
-<img src="asset/readme/savegame.svg" width="100%" alt="SAVE GAME? — pilih slot untuk terhubung">
+| Path | What it holds |
+|---|---|
+| `index.html` | The page: styles, layout, and the landscape engine |
+| `js/portfolio-data.js` | All content: projects, dashboards, experience, skills, certificates |
+| `asset/` | Photo, icons, and project previews |
+| `dashboard/` | Dashboard images |
 
-<a href="https://www.linkedin.com/in/akbaralqahri/"><img src="asset/readme/slot-linkedin.svg" width="100%" alt="SLOT 1 · LINKEDIN — CONNECT"></a>
-<a href="mailto:akbaralqahri@gmail.com"><img src="asset/readme/slot-email.svg" width="100%" alt="SLOT 2 · EMAIL — SEND MESSAGE"></a>
-<a href="https://akbaralqahri.github.io/portofolio/"><img src="asset/readme/slot-portfolio.svg" width="100%" alt="SLOT 3 · PORTFOLIO LIVE — VISIT WORLD"></a>
+To add or change a project, edit `js/portfolio-data.js`. The page renders everything from it.
 
-<img src="asset/readme/continue.svg" width="100%" alt="▶ CONTINUE YOUR QUEST...">
+## Contact
 
-<sub>Repo ini adalah source code situs portfolio saya — Data Analyst · Data Scientist · Data Engineer.<br>
-Pixel art digenerate custom untuk README ini. © 2026 Muhammad Ali Akbar Al-Qahri</sub>
+[LinkedIn](https://www.linkedin.com/in/akbaralqahri/) · [akbaralqahri@gmail.com](mailto:akbaralqahri@gmail.com)
 
-</div>
+© 2026 Muhammad Ali Akbar Al-Qahri
